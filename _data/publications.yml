@@ -68,7 +68,7 @@
       authors: "<u>S. Radway</u>, K. Quintanilla, C. Ludden, D. Votipka"
       venue: "CHI 2024"
       links:
-        - { label: "pdf", url: ""assets/papers/ferpa-directories.pdf }
+        - { label: "pdf", url: "assets/papers/ferpa-directories.pdf" }
         - { label: "video", url: "" }
 
 - year: 2022
