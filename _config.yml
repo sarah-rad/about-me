@@ -19,7 +19,7 @@ email_user: "sradway"
 email_domain: "g.harvard.edu"
 
 # Your photo: put the file in assets/img/ and set the path, or leave "" for a placeholder.
-headshot: "/assets/img/news/sradway-headshot.png"
+headshot: "assets/img/news/sradway-headshot.png"
 
 last_updated: "2026-12-11"
 
