@@ -1,0 +1,17 @@
+# Newest first. image is optional: put the file in assets/img/news/ and give its path.
+# Text may contain simple HTML such as <b>bold</b> or <a href="...">links</a>.
+- date: "2026-10"
+  text: "Presented <b>Priva-See</b> at CMU and at the Stanford Trust &amp; Safety Conference."
+  image: ""
+
+- date: "2026-05"
+  text: "Presented our working group’s results at the Privacy Law Scholars Conference."
+  image: ""
+
+- date: "2026-03"
+  text: "Presented Permissions Explorer to the Harvard Board of Overseers."
+  image: ""
+
+- date: "2025-10"
+  text: "IEEE Spectrum covered Amigo, our CCS 2025 paper."
+  image: ""

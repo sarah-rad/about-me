@@ -1,0 +1,93 @@
+# Grouped by year, newest first.
+# older: true  -> that year is tucked under "Show all publications".
+# Each link only appears once you fill in its url.
+# Wrap your own name in <u>…</u> so it is highlighted; * marks co-first authors.
+
+- year: 2026
+  papers:
+    - title: "Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
+      authors: "<u>S. Radway</u>, Z. Robert, M. Soto, J. Cimillo, S. Diaz, M. Marco, J. Mickens"
+      venue: "arXiv preprint 2609.28537"
+      links:
+        - { label: "pdf", url: "" }
+        - { label: "slides", url: "" }
+        - { label: "video", url: "" }
+
+    - title: "Inference-Engine Fingerprinting Attacks are Practical"   # TODO: check full title
+      authors: "<u>S. Radway</u>, A. Cheng, V. Janapa Reddi, J. Mickens"
+      venue: "arXiv preprint 2609.20614"
+      links:
+        - { label: "pdf", url: "" }
+
+    - title: "More Modalities More Problems"   # TODO: add full subtitle
+      authors: "<u>S. Radway</u>, M. Soto, S. Lama, C. Powers, D. Votipka"
+      venue: "PETS 2026"
+      links:
+        - { label: "pdf", url: "" }
+        - { label: "video", url: "" }
+
+    - title: "Policy Red Teaming: A Framework for Evaluating Technology Law"
+      authors: "<u>S. Radway</u>, et al."
+      venue: "PLSC 2026 · invited working-group paper"
+      links:
+        - { label: "pdf", url: "" }
+
+- year: 2025
+  papers:
+    - title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
+      authors: "D. Inyangson*, <u>S. Radway</u>*, T. Jois, N. Fazio, J. Mickens"
+      venue: "ACM CCS 2025"
+      links:
+        - { label: "pdf", url: "" }
+        - { label: "video", url: "" }
+        - { label: "press", url: "" }
+
+    - title: "Guillotine: Hypervisors for Isolating Malicious AIs"
+      authors: "J. Mickens, <u>S. Radway</u>, R. Netravali"
+      venue: "HotOS 2025"
+      links:
+        - { label: "pdf", url: "" }
+
+    - title: "Medical Data for Sale: Accessing Reproductive Health Information via the Data Brokerage Landscape"
+      authors: "D. Freed, et al."   # TODO: full author list with <u>S. Radway</u>
+      venue: "IEEE Security &amp; Privacy 23(4), 2025"
+      links:
+        - { label: "pdf", url: "" }
+
+    - title: "Grand Challenges for Research on Privacy Documents (Dagstuhl Seminar 25021)"
+      authors: "F. Schaub, et al."
+      venue: "Dagstuhl Reports 15(1), 2025 · invited working-group paper"
+      links:
+        - { label: "pdf", url: "" }
+
+    - title: "Fostering a Market for Responsible Data Practices"
+      authors: "N. Apthorpe, et al."
+      venue: "PrivaCI 2025 · invited working-group paper"
+      links:
+        - { label: "pdf", url: "" }
+
+- year: 2024
+  older: true
+  papers:
+    - title: "FERPA Student Directory Policies and Student Privacy Preferences"   # TODO: exact title
+      authors: "<u>S. Radway</u>, K. Quintanilla, C. Ludden, D. Votipka"
+      venue: "CHI 2024"
+      links:
+        - { label: "pdf", url: "" }
+        - { label: "video", url: "" }
+
+- year: 2022
+  older: true
+  papers:
+    - title: "Differential Privacy and Swapping in the US Census"   # TODO: exact title
+      authors: "M. Christ*, <u>S. Radway</u>*, S. M. Bellovin"
+      venue: "IEEE S&amp;P 2022"
+      links:
+        - { label: "pdf", url: "" }
+        - { label: "video", url: "" }
+
+    - title: "Survey and Analysis of U.S. Ransomware Policies"   # TODO: exact title
+      authors: "J. Blessing*, J. Drean*, <u>S. Radway</u>"
+      venue: "MIT Science Policy Review 3, pp. 38–46"
+      links:
+        - { label: "pdf", url: "" }

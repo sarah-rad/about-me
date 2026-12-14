@@ -1,0 +1,12 @@
+# Research-area cards. icon: phone | shield | scales
+- title: "AI &amp; device privacy"
+  icon: phone
+  text: "What AI agents can infer from your phone, fingerprinting inference engines, and permissions in mixed-reality headsets."
+
+- title: "Security for at-risk groups"
+  icon: shield
+  text: "Mesh messaging for protesters, reproductive-health data brokers, and student directory information."
+
+- title: "Tech policy, tested"
+  icon: scales
+  text: "Policy red teaming, differential privacy in the Census, and ransomware policy, with tools like Priva-See."

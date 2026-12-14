@@ -1,0 +1,56 @@
+# Newest first. older: true -> tucked under "All talks".
+- date: "2026-04"
+  title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
+  venue: "Tufts CS, Anonymous Communications Theory · Medford, MA"
+
+- date: "2026-02"
+  title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
+  venue: "Tufts CS Colloquium · Medford, MA"
+
+- date: "2026-02"
+  title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
+  venue: "Annual Boston Security Usability Day (ABSURD) · Boston, MA"
+
+- date: "2025-08"
+  title: "Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
+  venue: "Berkman Klein Center 2025–26 Launch Event · Cambridge, MA"
+
+- date: "2025-04"
+  title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
+  venue: "Tufts, Intro to Network Security"
+  older: true
+
+- date: "2025-02"
+  title: "Policy Red Teaming"
+  venue: "University of Iowa"
+  older: true
+
+- date: "2024-08"
+  title: "Policy Red Teaming"
+  venue: "Berkman Klein Center Lunch and Learn"
+  older: true
+
+- date: "2024-04"
+  title: "FERPA Student Directory Policies and Student Privacy Preferences"
+  venue: "ABSURD · Boston, MA"
+  older: true
+
+- date: "2024-04"
+  title: "Amigo: Anonymous Mesh Messaging in Groups"
+  venue: "CCNY Inaugural Cybersecurity Series · New York, NY"
+  older: true
+
+- date: "2023-11"
+  title: "The Politics of Privacy in the US Census"
+  venue: "Science in the News · Cambridge, MA"
+  older: true
+
+- date: "2022-06"
+  title: "Counting Kindergarteners: De-Identification’s Impact on Student Representation"
+  venue: "National Academies CNSTAT 2020 Census Data Products Workshop · Washington, DC"
+  older: true
+
+- date: "2021-11"
+  title: "Comparative Analysis of Differential Privacy and Swapping Methods in the US Census"
+  venue: "FCSM 2021 · virtual"
+  older: true
