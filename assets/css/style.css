@@ -171,3 +171,7 @@ footer {
 
 /* Service & teaching and Awards: one above the other */
 .two-col { flex-direction: column; gap: 64px; }
+
+/* Talks: venue as the headline, title underneath */
+.talk .sub { order: -1; font-size: 16px; font-weight: 500; color: var(--text); }
+.talk .talk-title { font-size: 14px; font-weight: 400; color: var(--text-2); }
