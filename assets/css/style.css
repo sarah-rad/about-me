@@ -164,5 +164,7 @@ footer {
 .sidebar .news-body { font-size: 15px; line-height: 1.55; }
 @media (max-width: 900px) {
   .layout { grid-template-columns: minmax(0, 1fr); gap: 52px; }
+  .content { display: contents; }
+  .intro { order: -2; }
   .sidebar { position: static; order: -1; }
 }
