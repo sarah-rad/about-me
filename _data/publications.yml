@@ -23,11 +23,11 @@
       links:
         - { label: "pdf", url: "assets/papers/vr-privacy.pdf" }
 
-    # - title: "Policy Red Teaming: A Framework for Evaluating Technology Law"
-    #   authors: "<u>S. Radway</u>, et al."
-    #   venue: "PLSC 2026 · invited working-group paper"
-    #   links:
-    #     - { label: "pdf", url: "" }
+    - title: "Policy Red Teaming: A Framework for Evaluating Technology Law"
+      authors: "<u>S. Radway</u>, et al."
+      venue: "PLSC 2026 · invited working-group paper"
+      links:
+        - { label: "pdf", url: "" }
 
 - year: 2025
   papers:
