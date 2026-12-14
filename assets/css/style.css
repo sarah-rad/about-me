@@ -160,7 +160,7 @@ footer {
 .sidebar h2 { font-size: 18px; }
 .sidebar .dated { gap: 18px; }
 .sidebar .news-item { flex-direction: column; align-items: stretch; gap: 8px; }
-.sidebar .news-item img { width: 100%; height: auto; aspect-ratio: 3 / 2; flex: none; }
+.sidebar .news-item img { width: 100%; height: auto; aspect-ratio: 3 / 2; flex: none; order: 1; }
 .sidebar .news-body { font-size: 15px; line-height: 1.55; }
 @media (max-width: 900px) {
   .layout { grid-template-columns: minmax(0, 1fr); gap: 52px; }
