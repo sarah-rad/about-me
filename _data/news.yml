@@ -1,5 +1,10 @@
 # Newest first. image is optional: put the file in assets/img/news/ and give its path.
 # Text may contain simple HTML such as <b>bold</b> or <a href="...">links</a>.
+
+- date: "2026-11"
+  text: "Presented Priva-See at Mozilla Festival."
+  image: ""
+  
 - date: "2026-10"
   text: "Presented Priva-See at CMU's Privacy Seminar"
   image: ""
