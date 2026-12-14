@@ -66,22 +66,6 @@ layout: default
     </div>
   </section>
 
-  <!-- <!-- ===== News (edit _data/news.yml) ===== -->
-  <section aria-labelledby="h-news">
-    <h2 id="h-news">Recent News</h2>
-    <ul class="dated">
-      {% for item in site.data.news %}
-      <li class="news-item">
-        {% if item.image and item.image != "" %}<img src="{{ item.image }}" alt="" loading="lazy">{% endif %}
-        <div class="news-body">
-          <span class="date">{{ item.date }}</span>
-          <span>{{ item.text }}</span>
-        </div>
-      </li>
-      {% endfor %}
-    </ul>
-  </section> -->
-
   <!-- ===== Publications (edit _data/publications.yml) ===== -->
   <section class="pubs" aria-labelledby="h-pubs">
     <h2 id="h-pubs">Publications</h2>
