@@ -1,0 +1,143 @@
+---
+layout: default
+---
+<main class="page">
+
+  <!-- ===== Intro ===== -->
+  <header class="intro">
+    <div class="who">
+      {% if site.headshot and site.headshot != "" %}
+      <img class="headshot" src="{{ site.headshot }}" alt="Photo of Sarah Radway">
+      {% else %}
+      <div class="headshot headshot--empty" aria-hidden="true">SR</div>
+      {% endif %}
+      <div class="who-text">
+        <h1>Sarah Radway<span class="cursor" aria-hidden="true"></span></h1>
+        <span class="tagline">{{ site.tagline }}</span>
+      </div>
+    </div>
+
+    <!-- Edit your bio here -->
+    <p class="bio">I work on security and privacy, with a focus on AI systems. I build tools that explain privacy and security problems to policymakers and the public, and propose technical and policy solutions. I’m advised by <a href="https://mickens.seas.harvard.edu/">James Mickens</a>, am an NSF Graduate Research Fellow, and spend much of my time at the <a href="https://cyber.harvard.edu/">Berkman Klein Center</a>.</p>
+
+    <nav class="buttons" aria-label="Links">
+      {% if site.cv and site.cv != "" %}
+      <a class="btn" href="{{ site.cv }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg>cv.pdf</a>
+      {% endif %}
+      {% if site.scholar and site.scholar != "" %}
+      <a class="btn" href="{{ site.scholar }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>scholar ↗</a>
+      {% endif %}
+      {% if site.github and site.github != "" %}
+      <a class="btn" href="{{ site.github }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 6l-6 6 6 6"/><path d="M16 6l6 6-6 6"/></svg>github ↗</a>
+      {% endif %}
+      <a class="btn" href="#contact" data-email-user="{{ site.email_user }}" data-email-domain="{{ site.email_domain }}">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>email</a>
+    </nav>
+  </header>
+
+  <!-- ===== Research areas (edit _data/research.yml) ===== -->
+  <section aria-labelledby="h-research">
+    <h2 id="h-research">Research areas</h2>
+    <div class="areas">
+      {% for area in site.data.research %}
+      <div class="card">
+        {% if area.icon == "phone" %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>{% endif %}
+        {% if area.icon == "shield" %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/></svg>{% endif %}
+        {% if area.icon == "scales" %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7h6z"/><path d="M19 7l-3 7h6z"/></svg>{% endif %}
+        <h3>{{ area.title }}</h3>
+        <p>{{ area.text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  <!-- ===== News (edit _data/news.yml) ===== -->
+  <section aria-labelledby="h-news">
+    <h2 id="h-news">News</h2>
+    <ul class="dated">
+      {% for item in site.data.news %}
+      <li class="news-item">
+        {% if item.image and item.image != "" %}<img src="{{ item.image }}" alt="" loading="lazy">{% endif %}
+        <div class="news-body">
+          <span class="date">{{ item.date }}</span>
+          <span>{{ item.text }}</span>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <!-- ===== Publications (edit _data/publications.yml) ===== -->
+  <section class="pubs" aria-labelledby="h-pubs">
+    <h2 id="h-pubs">Publications</h2>
+    {% for group in site.data.publications %}{% if group.older %}{% else %}
+    <div class="year">
+      <h3>{{ group.year }}</h3>
+      {% for p in group.papers %}
+      <article class="pub">
+        <span class="pub-title">{{ p.title }}</span>
+        <span class="pub-meta">{{ p.authors }} · <i>{{ p.venue }}</i></span>
+        <span class="pub-links">{% for l in p.links %}{% if l.url and l.url != "" %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endif %}{% endfor %}</span>
+      </article>
+      {% endfor %}
+    </div>
+    {% endif %}{% endfor %}
+    <details>
+      <summary>Show all publications</summary>
+      <div class="more">
+        {% for group in site.data.publications %}{% if group.older %}
+        <div class="year">
+          <h3>{{ group.year }}</h3>
+          {% for p in group.papers %}
+          <article class="pub">
+            <span class="pub-title">{{ p.title }}</span>
+            <span class="pub-meta">{{ p.authors }} · <i>{{ p.venue }}</i></span>
+            <span class="pub-links">{% for l in p.links %}{% if l.url and l.url != "" %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endif %}{% endfor %}</span>
+          </article>
+          {% endfor %}
+        </div>
+        {% endif %}{% endfor %}
+      </div>
+    </details>
+  </section>
+
+  <!-- ===== Talks (edit _data/talks.yml) ===== -->
+  <section aria-labelledby="h-talks">
+    <h2 id="h-talks">Talks</h2>
+    <ul class="dated">
+      {% for t in site.data.talks %}{% if t.older %}{% else %}
+      <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{{ t.title }}</span><span class="sub">{{ t.venue }}</span></span></li>
+      {% endif %}{% endfor %}
+    </ul>
+    <details>
+      <summary>All talks</summary>
+      <ul class="dated">
+        {% for t in site.data.talks %}{% if t.older %}
+        <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{{ t.title }}</span><span class="sub">{{ t.venue }}</span></span></li>
+        {% endif %}{% endfor %}
+      </ul>
+    </details>
+  </section>
+
+  <!-- ===== Service, teaching, awards (edit _data/cv.yml) ===== -->
+  <div class="two-col">
+    <section aria-labelledby="h-service">
+      <h2 id="h-service">Service &amp; teaching</h2>
+      <ul class="plain">
+        {% for s in site.data.cv.service %}<li>{{ s }}</li>{% endfor %}
+        {% for s in site.data.cv.teaching %}<li>{{ s }}</li>{% endfor %}
+      </ul>
+    </section>
+    <section aria-labelledby="h-awards">
+      <h2 id="h-awards">Awards</h2>
+      <ul class="plain">
+        {% for a in site.data.cv.awards %}<li>{{ a }}</li>{% endfor %}
+      </ul>
+    </section>
+  </div>
+
+  <footer id="contact">{{ site.email_user }} [at] {{ site.email_domain }} · last updated {{ site.last_updated }}</footer>
+</main>

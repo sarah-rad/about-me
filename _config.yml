@@ -1,0 +1,29 @@
+# Site settings: edit these, then commit. GitHub Pages rebuilds automatically.
+title: Sarah Radway
+description: >-
+  Sarah Radway is a PhD candidate in Computer Science at Harvard working on
+  security and privacy, with a focus on AI systems.
+url: "https://sarah-rad.github.io"
+baseurl: ""
+
+# Shown under your name
+tagline: "phd candidate @ harvard cs"
+
+# Header buttons. Leave a value empty ("") to hide that button.
+cv: "/assets/cv.pdf"
+scholar: ""            # paste your Google Scholar profile URL here
+github: ""             # optional, e.g. https://github.com/Sarah-rad
+
+# Email is assembled in the browser so scrapers can't read it from the page source.
+email_user: "sradway"
+email_domain: "g.harvard.edu"
+
+# Your photo: put the file in assets/img/ and set the path, or leave "" for a placeholder.
+headshot: ""
+
+last_updated: "2026-12-11"
+
+markdown: kramdown
+exclude:
+  - README.md
+  - preview/
