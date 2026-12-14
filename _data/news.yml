@@ -2,25 +2,29 @@
 # Text may contain simple HTML such as <b>bold</b> or <a href="...">links</a>.
 
 - date: "2026-11"
-  text: "Presented Priva-See at Mozilla Festival."
+  text: "Presented Priva-See at Mozilla Festival!"
   image: "assets/img/news/moz.PNG"
   
 - date: "2026-10"
-  text: "Presented Priva-See at CMU's Privacy Seminar"
+  text: "Presented Priva-See at CMU's Privacy Seminar!"
   image: ""
 
 - date: "2026-10"
-  text: "Presented Priva-See with Zoe at the Stanford Trust &amp; Safety Conference"
+  text: "Presented Priva-See with Zoe at the Stanford Trust &amp; Safety Conference!"
   image: "assets/img/news/stan.png"
 
 - date: "2026-05"
-  text: "Presented our working group’s findings at the Privacy Law Scholars Conference."
+  text: "Presented our working group’s findings at the Privacy Law Scholars Conference!"
   image: ""
 
 - date: "2026-03"
-  text: "Presented Priva-See to the Harvard Board of Overseers."
+  text: "Presented Priva-See to the Harvard Board of Overseers!"
   image: ""
 
 - date: "2025-10"
-  text: "IEEE Spectrum covered Amigo, my co-first author CCS 2025 paper."
+  text: "IEEE Spectrum covered Amigo, my co-first author CCS 2025 paper!"
   image: ""
+
+- date: "2025-10"
+  text: "Had so much fun presenting our paper, Amigo, at ACM CCS 2025 this week!"
+  image: "assets/img/news/ccs.png"
