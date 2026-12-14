@@ -146,3 +146,23 @@ footer {
   .cursor { height: 28px; width: 12px; }
 }
 .pub-links:empty { display: none; }
+
+/* ---------- Two-column layout: news in a side panel ---------- */
+.page { max-width: 1120px; }
+.bio { max-width: 720px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 56px; align-items: start; }
+.content { display: flex; flex-direction: column; gap: 64px; min-width: 0; }
+.sidebar {
+  position: sticky; top: 32px;
+  display: flex; flex-direction: column; gap: 16px;
+  padding: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+}
+.sidebar h2 { font-size: 18px; }
+.sidebar .dated { gap: 18px; }
+.sidebar .news-item { flex-direction: column; align-items: stretch; gap: 8px; }
+.sidebar .news-item img { width: 100%; height: auto; aspect-ratio: 3 / 2; flex: none; }
+.sidebar .news-body { font-size: 15px; line-height: 1.55; }
+@media (max-width: 900px) {
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 52px; }
+  .sidebar { position: static; order: -1; }
+}
