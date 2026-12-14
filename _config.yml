@@ -11,7 +11,7 @@ tagline: "phd candidate @ harvard cs"
 
 # Header buttons. Leave a value empty ("") to hide that button.
 cv: "/assets/cv.pdf"
-scholar: ""            # paste your Google Scholar profile URL here
+scholar: "https://scholar.google.com/citations?user=tkyHD4YAAAAJ&hl=en"            # paste your Google Scholar profile URL here
 github: ""             # optional, e.g. https://github.com/Sarah-rad
 
 # Email is assembled in the browser so scrapers can't read it from the page source.
