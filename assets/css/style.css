@@ -168,3 +168,6 @@ footer {
   .intro { order: -2; }
   .sidebar { position: static; order: -1; }
 }
+
+/* Service & teaching and Awards: one above the other */
+.two-col { flex-direction: column; gap: 64px; }
