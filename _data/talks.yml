@@ -1,4 +1,21 @@
 # Newest first. older: true -> tucked under "All talks".
+
+- date: "2026-12"
+  title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
+  venue: "CCC, MIT Media Lab · Boston, MA"
+
+- date: "2026-10"
+  title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
+  venue: "Mozilla Festival · Barcelona, Spain"
+
+- date: "2026-10"
+  title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
+  venue: "CMU Current Topics In Privacy Seminar · Pittsburgh, PA"
+  
+- date: "2026-09"
+  title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
+  venue: "Stanford Trust &amp; Safety Conference · Stanford, CA"
+
 - date: "2026-04"
   title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
   venue: "Tufts CS, Anonymous Communications Theory · Medford, MA"
