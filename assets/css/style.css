@@ -46,8 +46,9 @@ section { display: flex; flex-direction: column; gap: 16px; }
 .intro { display: flex; flex-direction: column; gap: 28px; }
 .who { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
 .headshot {
-  flex: 0 0 96px; width: 96px; height: 96px; border-radius: 50%;
-  object-fit: cover; background: #E8EAF0;
+  flex: 0 0 140px; width: 140px; height: 140px; border-radius: 50%;
+  object-fit: cover; object-position: 50% 30%;
+  background: #E8EAF0;
 }
 .headshot--empty {
   display: flex; align-items: center; justify-content: center;
