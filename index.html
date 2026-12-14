@@ -104,14 +104,14 @@ layout: default
   <section aria-labelledby="h-talks">
     <h2 id="h-talks">Talks</h2>
     <ul class="dated">
-      {% for t in site.data.talks %}{% if t.older %}{% else %}
+      {% for t in site.data.talks %}{% if t.featured %}
       <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{{ t.title }}</span><span class="sub">{{ t.venue }}</span></span></li>
       {% endif %}{% endfor %}
     </ul>
     <details>
       <summary>All talks</summary>
       <ul class="dated">
-        {% for t in site.data.talks %}{% if t.older %}
+        {% for t in site.data.talks %}
         <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{{ t.title }}</span><span class="sub">{{ t.venue }}</span></span></li>
         {% endif %}{% endfor %}
       </ul>
