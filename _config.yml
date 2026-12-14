@@ -10,7 +10,7 @@ baseurl: ""
 tagline: "phd candidate @ harvard cs"
 
 # Header buttons. Leave a value empty ("") to hide that button.
-cv: "/assets/cv.pdf"
+cv: "assets/cv.pdf"
 scholar: "https://scholar.google.com/citations?user=tkyHD4YAAAAJ&hl=en"            # paste your Google Scholar profile URL here
 github: "https://github.com/sarah-rad/"             # optional, e.g. https://github.com/Sarah-rad
 
