@@ -120,6 +120,7 @@ h2::before { content: ">"; font-family: var(--mono); font-size: 18px; font-weigh
 }
 .pub-title { font-weight: 600; }
 .pub-meta { font-size: 14px; color: var(--text-2); }
+.pub-venue { font-weight: 600; color: var(--accent); }
 .pub-meta u { text-decoration-thickness: 1px; text-underline-offset: 2px; color: var(--text); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px; font-family: var(--mono); font-size: 13px; }
 

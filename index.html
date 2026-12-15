@@ -73,7 +73,7 @@ layout: default
       {% for group in site.data.publications %}{% for p in group.papers %}
       <article class="pub{% if p.featured %} is-featured{% endif %}">
         <span class="pub-title">{{ p.title }}</span>
-        <span class="pub-meta">{{ p.authors }} · <i>{{ p.venue }}</i></span>
+        <span class="pub-meta">{{ p.authors }} · {% assign v = p.venue | split: " · " %}<i{% unless p.venue contains "arXiv" %} class="pub-venue"{% endunless %}>{{ v[0] }}</i>{% if v[1] %} · <i>{{ v[1] }}</i>{% endif %}</span>
         <span class="pub-links">{% for l in p.links %}{% if l.url and l.url != "" %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endif %}{% endfor %}</span>
       </article>
       {% endfor %}{% endfor %}

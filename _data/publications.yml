@@ -13,14 +13,14 @@
         - { label: "pdf", url: "assets/papers/priva-see.pdf" }
         - { label: "video", url: "https://vimeo.com/1246453205" }
 
-    - title: "Inference-Engine Fingerprinting Attacks are Practical"   # TODO: check full title
+    - title: "Inference-Engine Fingerprinting Attacks are Practical: Exploring Model-Driven Environmental Discovery, Exploitation, and Escape"
       authors: "<u>S. Radway</u>, A. Cheng, V. Janapa Reddi, J. Mickens"
       venue: "arXiv preprint 2609.20614, 2026"
       featured: true
       links:
         - { label: "pdf", url: "assets/papers/inf-engine-fingerprinting.pdf" }
 
-    - title: "More Modalities More Problems"   # TODO: add full subtitle
+    - title: "More Modalities, More Problems: Examining User Understanding of The Meta Quest Permissions Framework"
       authors: "<u>S. Radway</u>, M. Soto, S. Lama, C. Powers, D. Votipka"
       venue: "PETS 2026"
       featured: true
@@ -69,7 +69,7 @@
 
 - year: 2024
   papers:
-    - title: "FERPA Student Directory Policies and Student Privacy Preferences"   # TODO: exact title
+    - title: "An Investigation of US Universities’ Implementation of FERPA Student Directory Policies and Student Privacy Preferences"
       authors: "<u>S. Radway</u>, K. Quintanilla, C. Ludden, D. Votipka"
       venue: "CHI 2024"
       featured: true
@@ -79,14 +79,14 @@
 
 - year: 2022
   papers:
-    - title: "Differential Privacy and Swapping in the US Census"   # TODO: exact title
+    - title: "Differential Privacy and Swapping: Examining De-Identification’s Impact on Minority Representation and Privacy Preservation in the U.S. Census"
       authors: "M. Christ*, <u>S. Radway</u>*, S. M. Bellovin"
       venue: "IEEE S&amp;P 2022"
       featured: true
       links:
         - { label: "pdf", url: "assets/papers/census.pdf" }
 
-    - title: "Survey and Analysis of U.S. Ransomware Policies"   # TODO: exact title
+    - title: "Survey and Analysis of U.S. Policies to Address Ransomware"
       authors: "J. Blessing*, J. Drean*, <u>S. Radway</u>"
       venue: "MIT Science Policy Review 3, pp. 38–46, 2022"
       links:
