@@ -106,9 +106,11 @@ h2::before { content: ">"; font-family: var(--mono); font-size: 18px; font-weigh
 .talk-body { flex: 1 1 400px; display: flex; flex-direction: column; }
 .talk-title { font-weight: 500; }
 .sub { font-size: 14px; color: var(--text-2); }
+.talk-video { margin-left: 6px; font-family: var(--mono); font-size: 13px; white-space: nowrap; }
 
 /* ---------- Publications ---------- */
 .pubs { gap: 24px; }
+.pub-list { display: flex; flex-direction: column; gap: 14px; }
 .year { display: flex; flex-direction: column; gap: 14px; }
 .year h3 { margin: 0; font-family: var(--mono); font-size: 13px; font-weight: 500; color: var(--muted); }
 .year h3::before { content: "// "; }
@@ -121,8 +123,7 @@ h2::before { content: ">"; font-family: var(--mono); font-size: 18px; font-weigh
 .pub-meta u { text-decoration-thickness: 1px; text-underline-offset: 2px; color: var(--text); }
 .pub-links { display: flex; flex-wrap: wrap; gap: 12px; padding-top: 4px; font-family: var(--mono); font-size: 13px; }
 
-.featured-only .pub:not(.is-featured),
-.featured-only .year:not(:has(.is-featured)) { display: none; }
+.featured-only .pub:not(.is-featured) { display: none; }
 .pubs-toggle {
   align-self: flex-start; padding: 0; border: 0; background: none; cursor: pointer;
   font: inherit; font-size: 15px; font-weight: 500; color: var(--accent);

@@ -1,12 +1,13 @@
 # Newest first. image is optional: put the file in assets/img/news/ and give its path.
-# Text may contain simple HTML such as <b>bold</b> or <a href="...">links</a>.
+# Text may contain simple HTML such as <b>bold</b> or <a href='...'>links</a>
+# (use single quotes around the link address, since the text itself is in double quotes).
 
 - date: "Nov 2026"
-  text: "Presented Priva-See at Mozilla Festival!"
+  text: "Presented Priva-See at <a href='https://vimeo.com/1246453205'>Mozilla Festival</a>!"
   image: "assets/img/news/moz.PNG"
   
 - date: "Oct 2026"
-  text: "Presented Priva-See at CMU's Privacy Seminar!"
+  text: "Presented Priva-See at <a href='https://www.youtube.com/watch?v=DgT4470sJew'>CMU's Privacy Seminar</a>!"
   image: ""
 
 - date: "Oct 2026"
@@ -22,9 +23,9 @@
   image: ""
 
 - date: "Oct 2025"
-  text: "IEEE Spectrum covered Amigo, my co-first author CCS 2025 paper!"
+  text: "<a href='https://spectrum.ieee.org/mesh-network-political-protests-amigo'>IEEE Spectrum</a> covered Amigo, my co-first author CCS 2025 paper!"
   image: ""
 
 - date: "Oct 2025"
-  text: "Had so much fun presenting our paper, Amigo, at ACM CCS 2025 this week!"
+  text: "Had so much fun presenting our paper, <a href='assets/papers/amigo-protest.pdf'>Amigo</a>, at ACM CCS 2025 this week!"
   image: "assets/img/news/ccs.png"
