@@ -67,37 +67,41 @@ layout: default
   </section>
 
   <!-- ===== Publications (edit _data/publications.yml) ===== -->
-  <section class="pubs" aria-labelledby="h-pubs">
-    <h2 id="h-pubs">Featured Publications</h2>
-    {% for group in site.data.publications %}{% if group.older %}{% else %}
+  <section class="pubs" id="pubs" aria-labelledby="h-pubs">
+    <h2 id="h-pubs">Publications</h2>
+    {% for group in site.data.publications %}
     <div class="year">
       <h3>{{ group.year }}</h3>
       {% for p in group.papers %}
-      <article class="pub">
+      <article class="pub{% if p.featured %} is-featured{% endif %}">
         <span class="pub-title">{{ p.title }}</span>
         <span class="pub-meta">{{ p.authors }} · <i>{{ p.venue }}</i></span>
         <span class="pub-links">{% for l in p.links %}{% if l.url and l.url != "" %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endif %}{% endfor %}</span>
       </article>
       {% endfor %}
     </div>
-    {% endif %}{% endfor %}
-    <details>
-      <summary>Show all publications</summary>
-      <div class="more">
-        {% for group in site.data.publications %}{% if group.older %}
-        <div class="year">
-          <h3>{{ group.year }}</h3>
-          {% for p in group.papers %}
-          <article class="pub">
-            <span class="pub-title">{{ p.title }}</span>
-            <span class="pub-meta">{{ p.authors }} · <i>{{ p.venue }}</i></span>
-            <span class="pub-links">{% for l in p.links %}{% if l.url and l.url != "" %}<a href="{{ l.url }}">[{{ l.label }}]</a>{% endif %}{% endfor %}</span>
-          </article>
-          {% endfor %}
-        </div>
-        {% endif %}{% endfor %}
-      </div>
-    </details>
+    {% endfor %}
+    <button type="button" class="pubs-toggle" id="pubs-toggle" hidden></button>
+    <script>
+      /* Starts on featured papers only; the button swaps between featured and all. */
+      (function () {
+        var pubs = document.getElementById("pubs");
+        var heading = document.getElementById("h-pubs");
+        var button = document.getElementById("pubs-toggle");
+        function show(all) {
+          pubs.classList.toggle("featured-only", !all);
+          heading.textContent = all ? "All Publications" : "Featured Publications";
+          button.textContent = all ? "Show featured publications ↑" : "Show all publications ↓";
+        }
+        button.addEventListener("click", function () {
+          var all = pubs.classList.contains("featured-only");
+          show(all);
+          if (!all) pubs.scrollIntoView();
+        });
+        button.hidden = false;
+        show(false);
+      })();
+    </script>
   </section>
 
   <!-- ===== Talks (edit _data/talks.yml) ===== -->
@@ -105,14 +109,14 @@ layout: default
     <h2 id="h-talks">Featured Talks</h2>
     <ul class="dated">
       {% for t in site.data.talks %}{% if t.featured %}
-      <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{{ t.title }}</span><span class="sub">{{ t.venue }}</span></span></li>
+      <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{% if t.url and t.url != "" %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span><span class="sub">{{ t.venue }}</span></span></li>
       {% endif %}{% endfor %}
     </ul>
     <details>
       <summary>All talks</summary>
       <ul class="dated">
         {% for t in site.data.talks %}
-        <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{{ t.title }}</span><span class="sub">{{ t.venue }}</span></span></li>
+        <li class="talk"><span class="date">{{ t.date }}</span><span class="talk-body"><span class="talk-title">{% if t.url and t.url != "" %}<a href="{{ t.url }}">{{ t.title }}</a>{% else %}{{ t.title }}{% endif %}</span><span class="sub">{{ t.venue }}</span></span></li>
         {% endfor %}
       </ul>
     </details>
@@ -129,9 +133,14 @@ layout: default
     </section>
     <section aria-labelledby="h-awards">
       <h2 id="h-awards">Awards</h2>
-      <ul class="plain">
-        {% for a in site.data.cv.awards %}<li>{{ a }}</li>{% endfor %}
-      </ul>
+      {% for group in site.data.cv.awards %}
+      <div class="year">
+        <h3>{{ group.year }}</h3>
+        <ul class="plain">
+          {% for a in group.items %}<li>{% if a.url and a.url != "" %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</li>{% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
     </section>
   </div>
 

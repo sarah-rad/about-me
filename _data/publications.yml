@@ -1,5 +1,5 @@
 # Grouped by year, newest first.
-# older: true  -> that year is tucked under "Show all publications".
+# featured: true -> shown by default; the rest appear after clicking "Show all publications".
 # Each link only appears once you fill in its url.
 # Wrap your own name in <u>…</u> so it is highlighted; * marks co-first authors.
 
@@ -8,18 +8,21 @@
     - title: "Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
       authors: "<u>S. Radway</u>, Z. Robert, M. Soto, J. Cimillo, S. Diaz, M. Marco, J. Mickens"
       venue: "arXiv preprint 2609.28537"
+      featured: true
       links:
         - { label: "pdf", url: "assets/papers/priva-see.pdf" }
 
     - title: "Inference-Engine Fingerprinting Attacks are Practical"   # TODO: check full title
       authors: "<u>S. Radway</u>, A. Cheng, V. Janapa Reddi, J. Mickens"
       venue: "arXiv preprint 2609.20614"
+      featured: true
       links:
         - { label: "pdf", url: "assets/papers/inf-engine-fingerprinting.pdf" }
 
     - title: "More Modalities More Problems"   # TODO: add full subtitle
       authors: "<u>S. Radway</u>, M. Soto, S. Lama, C. Powers, D. Votipka"
       venue: "PETS 2026"
+      featured: true
       links:
         - { label: "pdf", url: "assets/papers/vr-privacy.pdf" }
 
@@ -34,6 +37,7 @@
     - title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
       authors: "D. Inyangson*, <u>S. Radway</u>*, T. Jois, N. Fazio, J. Mickens"
       venue: "ACM CCS 2025"
+      featured: true
       links:
         - { label: "pdf", url: "assets/papers/amigo-protest.pdf" }
 
@@ -62,21 +66,21 @@
         - { label: "pdf", url: "" }
 
 - year: 2024
-  older: true
   papers:
     - title: "FERPA Student Directory Policies and Student Privacy Preferences"   # TODO: exact title
       authors: "<u>S. Radway</u>, K. Quintanilla, C. Ludden, D. Votipka"
       venue: "CHI 2024"
+      featured: true
       links:
         - { label: "pdf", url: "assets/papers/ferpa-directories.pdf" }
         - { label: "video", url: "" }
 
 - year: 2022
-  older: true
   papers:
     - title: "Differential Privacy and Swapping in the US Census"   # TODO: exact title
       authors: "M. Christ*, <u>S. Radway</u>*, S. M. Bellovin"
       venue: "IEEE S&amp;P 2022"
+      featured: true
       links:
         - { label: "pdf", url: "assets/papers/census.pdf" }
 

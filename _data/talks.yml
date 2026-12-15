@@ -1,72 +1,89 @@
 # Newest first. older: true -> tucked under "All talks".
+# url is optional: fill it in and the talk title becomes a link.
 
 - date: "Dec 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "CCC, MIT Media Lab · Boston, MA"
+  url: ""
 
 - date: "Oct 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "Mozilla Festival · Barcelona, Spain"
   featured: true
+  url: "https://vimeo.com/1246453205"
 
 - date: "Oct 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "CMU Current Topics In Privacy Seminar · Pittsburgh, PA"
   featured: true
+  url: "https://www.youtube.com/watch?v=DgT4470sJew"
   
 - date: "Sep 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "Stanford Trust &amp; Safety Conference · Stanford, CA"
   featured: true
+  url: ""
 
 - date: "Apr 2026"
   title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
   venue: "Tufts Anonymous Communications Theory Course · Medford, MA"
+  url: ""
 
 - date: "Feb 2026"
   title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
   venue: "Tufts Computer Science Colloquium · Medford, MA"
+  url: "http://www.cs.tufts.edu/t/colloquia/spring2026"
 
 - date: "Feb 2026"
   title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
   venue: "Annual Boston Security Usability Day (ABSURD) · Boston, MA"
+  url: "https://absurd.cs.tufts.edu/index.html"
 
 - date: "Aug 2025"
   title: "Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "Berkman Klein Center 2025–26 Launch Event · Cambridge, MA"
   featured: true
+  url: ""
 
 - date: "Apr 2025"
   title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
   venue: "Tufts, Intro to Network Security Course"
+  url: ""
 
 - date: "Feb 2025"
   title: "Policy Red Teaming"
   venue: "University of Iowa"
+  url: ""
 
 - date: "Aug 2024"
   title: "Policy Red Teaming"
   venue: "Harvard Law School: Lunch and Learn"
   featured: true
+  url: ""
 
 - date: "Apr 2024"
   title: "FERPA Student Directory Policies and Student Privacy Preferences"
   venue: "Annual Boston Security Usability Day (ABSURD) · Boston, MA"
+  url: "https://absurd.cs.tufts.edu/"
 
 - date: "Apr 2024"
   title: "Amigo: Anonymous Mesh Messaging in Groups"
   venue: "CCNY Inaugural Cybersecurity Series · New York, NY"
+  url: "https://www.ccny.cuny.edu/eleceng/events"
 
 - date: "Nov 2023"
   title: "The Politics of Privacy in the US Census"
   venue: "Science in the News · Cambridge, MA"
+  url: "https://twitter.com/SITNBoston/status/1724940896490168540"
 
 - date: "Jun 2022"
   title: "Counting Kindergarteners: De-Identification’s Impact on Student Representation"
   venue: "National Academies CNSTAT 2020 Census Data Products Workshop · Washington, DC"
   featured: true
+  url: "https://www.nationalacademies.org/event/06-21-2022/2020-census-data-products-workshop-on-the-demographic-and-housing-characteristics-files#sectionEventMaterials"
 
 - date: "Nov 2021"
   title: "Comparative Analysis of Differential Privacy and Swapping Methods in the US Census"
   venue: "FCSM 2021 · virtual"
   featured: true
+  url: "https://copafs.org/fcsm-2021-conference-program/"

@@ -11,12 +11,33 @@ teaching:
   - "Student Coordinator, Emerging Scholars Program (2021–23)"
   - "Group Leader, SUITS Research Team (2019–21)"
 
+# Grouped by year, newest first.
+# url is optional: fill it in and the award becomes a link.
 awards:
-  - "Outstanding Graduate Contributor to Engineering Education Award, Tufts (2023)"
-  - "Harvard GSAS Prize Fellowship (2023)"
-  - "NSF Graduate Research Fellowship (2022)"
-  - "Kirk and Janelle Loevner Endowed Fellowship (2022–23)"
-  - "1st place, 15-minute talk, Tufts Student Research Competition (2022)"
-  - "Columbia CS Theodore R. Bashkow Award (2021)"
-  - "NASA SUITS Finalist (2021)"
-  - "Columbia Leadership and Excellence Award (2020)"
+  - year: 2023
+    items:
+      - title: "Outstanding Graduate Contributor to Engineering Education Award, Tufts"
+        url: ""
+      - title: "Harvard GSAS Prize Fellowship"
+        url: ""
+
+  - year: 2022
+    items:
+      - title: "NSF Graduate Research Fellowship"
+        url: ""
+      - title: "Kirk and Janelle Loevner Endowed Fellowship (2022–23)"
+        url: ""
+      - title: "1st place, 15-minute talk, Tufts Student Research Competition"
+        url: ""
+
+  - year: 2021
+    items:
+      - title: "Columbia CS Theodore R. Bashkow Award"
+        url: ""
+      - title: "NASA SUITS Finalist"
+        url: ""
+
+  - year: 2020
+    items:
+      - title: "Columbia Leadership and Excellence Award"
+        url: ""
