@@ -1,72 +1,72 @@
 # Newest first. older: true -> tucked under "All talks".
 
-- date: "2026-12"
+- date: "Dec 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "CCC, MIT Media Lab · Boston, MA"
 
-- date: "2026-10"
+- date: "Oct 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "Mozilla Festival · Barcelona, Spain"
   featured: true
 
-- date: "2026-10"
+- date: "Oct 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "CMU Current Topics In Privacy Seminar · Pittsburgh, PA"
   featured: true
   
-- date: "2026-09"
+- date: "Sep 2026"
   title: "Priva-See: Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "Stanford Trust &amp; Safety Conference · Stanford, CA"
   featured: true
 
-- date: "2026-04"
+- date: "Apr 2026"
   title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
   venue: "Tufts Anonymous Communications Theory Course · Medford, MA"
 
-- date: "2026-02"
+- date: "Feb 2026"
   title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
   venue: "Tufts Computer Science Colloquium · Medford, MA"
 
-- date: "2026-02"
+- date: "Feb 2026"
   title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
   venue: "Annual Boston Security Usability Day (ABSURD) · Boston, MA"
 
-- date: "2025-08"
+- date: "Aug 2025"
   title: "Privacy Leakage Through AI-mediated Analysis of Smartphone Data"
   venue: "Berkman Klein Center 2025–26 Launch Event · Cambridge, MA"
   featured: true
 
-- date: "2025-04"
+- date: "Apr 2025"
   title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
   venue: "Tufts, Intro to Network Security Course"
 
-- date: "2025-02"
+- date: "Feb 2025"
   title: "Policy Red Teaming"
   venue: "University of Iowa"
 
-- date: "2024-08"
+- date: "Aug 2024"
   title: "Policy Red Teaming"
   venue: "Harvard Law School: Lunch and Learn"
   featured: true
 
-- date: "2024-04"
+- date: "Apr 2024"
   title: "FERPA Student Directory Policies and Student Privacy Preferences"
   venue: "Annual Boston Security Usability Day (ABSURD) · Boston, MA"
 
-- date: "2024-04"
+- date: "Apr 2024"
   title: "Amigo: Anonymous Mesh Messaging in Groups"
   venue: "CCNY Inaugural Cybersecurity Series · New York, NY"
 
-- date: "2023-11"
+- date: "Nov 2023"
   title: "The Politics of Privacy in the US Census"
   venue: "Science in the News · Cambridge, MA"
 
-- date: "2022-06"
+- date: "Jun 2022"
   title: "Counting Kindergarteners: De-Identification’s Impact on Student Representation"
   venue: "National Academies CNSTAT 2020 Census Data Products Workshop · Washington, DC"
   featured: true
 
-- date: "2021-11"
+- date: "Nov 2021"
   title: "Comparative Analysis of Differential Privacy and Swapping Methods in the US Census"
   venue: "FCSM 2021 · virtual"
   featured: true
