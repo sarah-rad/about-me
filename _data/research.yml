@@ -1,10 +1,11 @@
 # Research-area cards. icon: phone | shield | scales
 - title: "AI Systems Security &amp; Privacy"
   icon: phone
-  text: "."
+  text: ""
 
 - title: "Security For At-Risk Groups"
   icon: shield
+  demo: traffic   # shows the "What can I tell about you?" button
   text: "Mesh messaging for protesters, reproductive-health data brokers, and student directory information misuse."
 
 - title: "Public Data &amp; Policy"

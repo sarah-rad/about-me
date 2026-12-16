@@ -3,15 +3,15 @@
 # (use single quotes around the link address, since the text itself is in double quotes).
 
 - date: "Nov 2026"
-  text: "<a href='https://vimeo.com/1246453205'>Presented Priva-See</a> at Mozilla Festival!"
+  text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> at Mozilla Festival! Video link <a href='https://vimeo.com/1246453205'>here</a>!"
   image: "assets/img/news/moz.PNG"
   
 - date: "Oct 2026"
-  text: "<a href='https://www.youtube.com/watch?v=DgT4470sJew'>Presented Priva-See</a> at CMU's Privacy Seminar!"
+  text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> at CMU's Privacy Seminar! Video link <a href='https://www.youtube.com/watch?v=DgT4470sJew'>here</a>!"
   image: ""
 
 - date: "Oct 2026"
-  text: "<a href='https://stanford.confex.com/stanford/2026/webprogram/Paper123456.html'>Presented Priva-See</a> with Zoe at the Stanford Trust &amp; Safety Conference!"
+  text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> with Zoe at the <a href='https://stanford.confex.com/stanford/2026/webprogram/Paper123456.html'>Stanford Trust &amp; Safety Conference</a>!"
   image: "assets/img/news/stan.png"
 
 - date: "May 2026"
@@ -27,5 +27,5 @@
   image: ""
 
 - date: "Oct 2025"
-  text: "Had so much fun presenting our paper, <a href='assets/papers/amigo-protest.pdf'>Amigo</a>, at ACM CCS 2025 this week!"
+  text: "Presented <a href='https://arxiv.org/pdf/2509.28537'>Amigo</a> at ACM CCS 2025 this week!"
   image: "assets/img/news/ccs.png"
