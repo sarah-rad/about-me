@@ -1,0 +1,50 @@
+---
+layout: default
+title: "Public Data & Policy"
+description: "Overview of my research on technology policy, including US Census privacy, ransomware, policy red teaming and responsible data practices."
+permalink: /policy/
+---
+<main class="page page--narrow">
+
+  <header class="topic-intro">
+    <a class="back" href="/">← Sarah Radway</a>
+    <h1>Public Data &amp; Policy</h1>
+    <p>Laws shape how technology treats people, and technology determines whether those laws work. I bring technical evidence to policy questions, and I work with legal scholars and policymakers to find where the rules fall short.</p>
+  </header>
+
+  <!-- ===== Research ===== -->
+  <section aria-labelledby="h-topics">
+    <h2 id="h-topics">How do we…</h2>
+
+    <article class="case">
+      <h3>Protect census answers and still count everyone?</h3>
+      <p>Census data helps decide where public money goes, so undercounting a community can cost it funding. Exposing people’s answers can be dangerous too: during World War II, census data was used to target Japanese Americans for imprisonment. For 2020, the Census Bureau changed how it protects people’s answers, from a method called swapping to one called differential privacy, and critics worried that minority groups would be miscounted.</p>
+      <p><b>What we found:</b> We compared the two methods, both mathematically and in experiments. Differential privacy represented minority groups about as accurately as swapping did, with stronger privacy guarantees. Swapping also put a disproportionate share of the privacy risk on minority groups.</p>
+      <p class="case-paper"><a href="/assets/papers/census.pdf">Differential Privacy and Swapping: Examining De-Identification’s Impact on Minority Representation and Privacy Preservation in the U.S. Census</a> <span class="pub-venue">IEEE S&amp;P 2022</span></p>
+    </article>
+
+    <article class="case">
+      <h3>Stop ransomware?</h3>
+      <p>Ransomware attacks have hit hospitals, schools and energy companies. In 2021, one shut down the Colonial Pipeline and led to fuel shortages across much of the East Coast.</p>
+      <p><b>What we found:</b> We reviewed the main US policy proposals: banning ransom payments, requiring victims to report attacks, and regulating cryptocurrency exchanges. Few rules existed at the state or federal level, and companies often lacked the incentive or resources to protect themselves. Because ransoms are usually paid in cryptocurrency, regulating those payments could have a substantial effect.</p>
+      <p class="case-paper"><a href="/assets/papers/ransomware-policy.pdf">Survey and Analysis of U.S. Policies to Address Ransomware</a> <span class="pub-venue">MIT Science Policy Review 2022</span></p>
+    </article>
+
+    <article class="case">
+      <h3>Find the holes in a law before someone else does?</h3>
+      <p>Security teams hire people to attack their own systems, so they can fix the weaknesses first. This is called red teaming. Laws have weaknesses too, but they’re rarely tested this way.</p>
+      <p><b>What I’m building:</b> Policy red teaming, which applies these security methods to technology law and policy. I created and led a working group on it at Harvard’s Berkman Klein Center, and we presented our findings at the Privacy Law Scholars Conference.</p>
+      <p class="case-paper">Policy Red Teaming: A Framework for Evaluating Technology Law <span class="pub-venue">PLSC 2026</span></p>
+    </article>
+
+    <article class="case">
+      <h3>Make companies more open about our data?</h3>
+      <p>Privacy policies are meant to tell us what happens to our data, but few of us read them. Companies also need good reasons to treat that data responsibly.</p>
+      <p><b>What I’ve contributed to:</b> Two working groups of researchers from different fields: one on the biggest open problems in privacy documents, and one on creating a market for responsible data practices.</p>
+      <p class="case-paper"><a href="https://doi.org/10.4230/DagRep.15.1.1">Grand Challenges for Research on Privacy Documents (Dagstuhl Seminar 25021)</a> <span class="pub-venue">Dagstuhl Reports 2025</span></p>
+      <p class="case-paper">Fostering a Market for Responsible Data Practices <span class="pub-venue">PrivaCI 2025</span></p>
+    </article>
+  </section>
+
+  <footer><a href="/">← back to my homepage</a></footer>
+</main>

@@ -61,7 +61,7 @@ layout: default
         {% if area.icon == "scales" %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7h6z"/><path d="M19 7l-3 7h6z"/></svg>{% endif %}
         <h3>{{ area.title }}</h3>
         <p>{{ area.text }}</p>
-        {% if area.page and area.page != "" %}<a class="card-more" href="{{ area.page }}">{{ area.page_label }} →</a>{% endif %}
+        {% if area.page and area.page != "" %}<a class="btn card-more" href="{{ area.page }}" aria-label="{{ area.page_label }}: {{ area.title }}">{{ area.page_label }} →</a>{% endif %}
       </div>
       {% endfor %}
     </div>
