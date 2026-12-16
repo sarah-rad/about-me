@@ -96,36 +96,6 @@ h2::before { content: ">"; font-family: var(--mono); font-size: 18px; font-weigh
 .card p { margin: 0; font-size: 14px; line-height: 1.55; color: var(--text-2); }
 .card-more { margin-top: auto; padding-top: 6px; font-family: var(--mono); font-size: 13px; font-weight: 500; }
 
-/* "What can I tell about you?" demo */
-.leak {
-  padding: 20px; border-radius: 10px; background: #16181D; color: #E8EAF0;
-  font-family: var(--mono); font-size: 14px; line-height: 1.55;
-}
-.leak p, .leak dl, .leak dd { margin: 0; }
-.leak h3 { margin: 24px 0 10px; font-family: var(--mono); font-size: 14px; font-weight: 500; color: #9DB2FF; }
-.leak dl { display: flex; flex-direction: column; gap: 4px; }
-.leak .leak-total { margin: 20px 0 18px; }
-.leak-row { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 0 16px; }
-.leak-row dt { color: #A9AFBD; }
-.leak-row dd { grid-column: 2; overflow-wrap: anywhere; }
-.leak-note { color: #A9AFBD; font-size: 13px; }
-.leak-step { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-bottom: 18px; padding-top: 18px; border-top: 1px solid #3A3E49; }
-.leak-step[hidden], .leak-open[hidden] { display: none; }
-.leak-step a { color: #9DB2FF; text-decoration: underline; }
-.leak-ip {
-  padding: 8px 14px; border: 1px solid #9DB2FF; border-radius: 8px;
-  background: none; color: #9DB2FF; font: inherit; cursor: pointer;
-}
-.leak-ip:hover:not(:disabled) { background: #9DB2FF; color: #16181D; }
-.leak-open { align-self: flex-start; cursor: pointer; font-family: var(--mono); }
-.leak-open:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.leak-ip:focus-visible { outline: 2px solid #E8EAF0; outline-offset: 2px; }
-@media (max-width: 560px) {
-  .leak-row { grid-template-columns: minmax(0, 1fr); }
-  .leak-row dd { grid-column: 1; }
-  .leak dl { gap: 10px; }
-}
-
 /* ---------- Topic pages (at-risk.html) ---------- */
 .topic-intro { display: flex; flex-direction: column; gap: 16px; }
 .topic-intro p, .case p { margin: 0; }

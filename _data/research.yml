@@ -2,15 +2,15 @@
 # page and page_label are optional: they add a link at the bottom of the card.
 - title: "AI Systems Security &amp; Privacy"
   icon: phone
-  text: "I explore the capability of AI systems to create security and privacy harms, ranging from learning sensitive information about users to evading sandboxing mechanisms. I also explore how to prevent these harms."
+  text: "I explore the capability of AI systems to create security and privacy harms, ranging from <a href='assets/papers/priva-see.pdf'>learning sensitive information about users</a> to <a href='assets/papers/inf-engine-fingerprinting.pdf'>evading sandboxing mechanisms</a>. I also explore how to <a href='assets/papers/guillotine-hypervisor.pdf'>prevent these harms</a>."
 
 - title: "Security For At-Risk Groups"
   icon: shield
   page: "/at-risk/"   # at-risk.html
-  page_label: "What can I tell about you?"
+  page_label: "Read more about this work"
   text: "I explore how sensitive information can be learned about users in sensitive groups (<a href='assets/papers/amigo-protest.pdf'>protesters</a>, <a href='assets/papers/ferpa-directories.pdf'>students</a>, and those <a href='https://doi.org/10.1109/MSEC.2025.3579318'>seeking sensitive reproductive healthcare</a>), and build systems to prevent these types of harms."
 
 - title: "Public Data &amp; Policy"
   icon: scales
   # text: "Differential privacy in the Census, policy red teaming, and ransomware policy,."
-  text: "I explore how technology and regulation intersect, and how we can learn from one anothers work."
+  text: "I explore how technology and regulation intersect, and how we can inform one another's work. For example, I have provided quantitative analyses of US Census de-identification methods and I have contributed to working groups on privacy documents and responsible data practices."
