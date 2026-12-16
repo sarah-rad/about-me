@@ -3,15 +3,15 @@
 # (use single quotes around the link address, since the text itself is in double quotes).
 
 - date: "Nov 2026"
-  text: "Presented Priva-See at <a href='https://vimeo.com/1246453205'>Mozilla Festival</a>!"
+  text: "<a href='https://vimeo.com/1246453205'>Presented Priva-See</a> at Mozilla Festival!"
   image: "assets/img/news/moz.PNG"
   
 - date: "Oct 2026"
-  text: "Presented Priva-See at <a href='https://www.youtube.com/watch?v=DgT4470sJew'>CMU's Privacy Seminar</a>!"
+  text: "<a href='https://www.youtube.com/watch?v=DgT4470sJew'>Presented Priva-See</a> at CMU's Privacy Seminar!"
   image: ""
 
 - date: "Oct 2026"
-  text: "Presented Priva-See with Zoe at the Stanford Trust &amp; Safety Conference!"
+  text: "<a href='https://stanford.confex.com/stanford/2026/webprogram/Paper123456.html'>Presented Priva-See</a> with Zoe at the Stanford Trust &amp; Safety Conference!"
   image: "assets/img/news/stan.png"
 
 - date: "May 2026"
