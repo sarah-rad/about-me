@@ -61,18 +61,10 @@ layout: default
         {% if area.icon == "scales" %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M5 7h14"/><path d="M5 7l-3 7h6z"/><path d="M19 7l-3 7h6z"/></svg>{% endif %}
         <h3>{{ area.title }}</h3>
         <p>{{ area.text }}</p>
-        {% if area.demo == "traffic" %}<button type="button" class="card-demo" id="leak-open" aria-expanded="false" aria-controls="leak-panel" hidden>What can I tell about you?</button>{% endif %}
+        {% if area.page and area.page != "" %}<a class="card-more" href="{{ area.page }}">{{ area.page_label }} →</a>{% endif %}
       </div>
       {% endfor %}
     </div>
-    <!-- Demo opened from the at-risk groups card (assets/js/leak-demo.js) -->
-    <div class="leak" id="leak-panel" hidden>
-      <p class="leak-title">You clicked one button. Here's what your browser tells any site that asks:</p>
-      <dl id="leak-out" aria-live="polite"></dl>
-      <button type="button" class="leak-ip" id="leak-ip" hidden>now look up my IP address</button>
-      <p class="leak-note">I don't save any of this. The IP lookup only runs if you click it, and asks <a href="https://www.geojs.io/">geojs.io</a>, which will see your IP address.</p>
-    </div>
-    <script src="/assets/js/leak-demo.js?v={{ site.time | date: '%s' }}" defer></script>
   </section>
 
   <!-- ===== Publications (edit _data/publications.yml) ===== -->

@@ -1,12 +1,14 @@
 # Research-area cards. icon: phone | shield | scales
+# page and page_label are optional: they add a link at the bottom of the card.
 - title: "AI Systems Security &amp; Privacy"
   icon: phone
-  text: ""
+  text: "What privacy-invasive attributes can AI systems learn about you? How can AI systems evade sandboxing mechanisms? How can we prevent these harms?"
 
 - title: "Security For At-Risk Groups"
   icon: shield
-  demo: traffic   # shows the "What can I tell about you?" button
-  text: "Mesh messaging for protesters, reproductive-health data brokers, and student directory information misuse."
+  page: "/at-risk/"   # at-risk.html
+  page_label: "What can I tell about you?"
+  text: "I explore how sensitive information can be learned about users in sensitive groups (<a href='assets/papers/amigo-protest.pdf'>protesters</a>, <a href='assets/papers/ferpa-directories.pdf'>students</a>, and those seeking sensitive <a href='https://doi.org/10.1109/MSEC.2025.3579318'>reproductive healthcare</a>), and build systems to prevent these types of harms."
 
 - title: "Public Data &amp; Policy"
   icon: scales

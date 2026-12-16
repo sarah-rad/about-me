@@ -1,0 +1,57 @@
+---
+layout: default
+title: "Security for At-Risk Groups"
+description: "Overview of my research on security and privacy for at-risk groups, including protesters, students, and those seeking reproductive healthcare."
+permalink: /at-risk/
+---
+<main class="page page--narrow">
+
+  <header class="topic-intro">
+    <a class="back" href="/">← Sarah Radway</a>
+    <h1>Security for At-Risk Groups</h1>
+    <p>Everyone gives away information about themselves. For some people, that information can put them in danger. I build tools that help protect them, and I investigate the practices that put them at risk.</p>
+    <p>But first, let’s talk about you.</p>
+  </header>
+
+  <!-- ===== Demo (assets/js/leak-demo.js) ===== -->
+  <section aria-labelledby="h-you">
+    <h2 id="h-you">What can I tell about you?</h2>
+    <button type="button" class="btn leak-open" id="leak-open" aria-expanded="false" aria-controls="leak-panel" hidden>go on, show me</button>
+    <noscript><p>You have JavaScript turned off, so this demo can’t run. Good for you!</p></noscript>
+    <div class="leak" id="leak-panel" hidden>
+      <p>You clicked one button. Here’s what your browser tells any site that asks:</p>
+      <dl id="leak-out" aria-live="polite"></dl>
+      <button type="button" class="leak-ip" id="leak-ip" hidden>now look up my IP address</button>
+      <p class="leak-note">I don’t save any of this. The IP lookup only runs if you click it, and asks <a href="https://www.geojs.io/">geojs.io</a>, which will see your IP address.</p>
+    </div>
+  </section>
+
+  <!-- ===== Research. data-watch is the name the demo uses for a link the visitor hovers over or opens. ===== -->
+  <section aria-labelledby="h-imagine">
+    <h2 id="h-imagine">Now imagine you’re…</h2>
+
+    <article class="case">
+      <h3>A protester</h3>
+      <p>Your government shuts down the internet to stop you and everyone around you from organizing. There were as many as 283 internet shutdowns across 39 countries in 2023 alone. If your messages are intercepted, they can be used to identify the protest’s leaders and redirect the police.</p>
+      <p><b>What we built:</b> Amigo, a system that passes encrypted group messages directly between nearby phones, with no internet needed. We designed it around how protesters really move and organize, including what happens when the police suddenly show up. Our simulations also show what still has to be solved before secure mesh networks can work for protests of thousands.</p>
+      <p class="case-paper"><a href="/assets/papers/amigo-protest.pdf" data-watch="the Amigo paper">Amigo: Secure Group Mesh Messaging in Realistic Protest Settings</a> <span class="pub-venue">ACM CCS 2025</span></p>
+    </article>
+
+    <article class="case">
+      <h3>A student</h3>
+      <p>Under US privacy law, your university can share your “directory information”, such as your name and contact details, without asking you first. You can opt out, if you know that you can and work out how.</p>
+      <p><b>What we found:</b> We looked at 100 top-ranked US universities. Many publish students’ contact information online, and public records requests showed that data brokers get student data from some of them. We then surveyed 991 students about what they would want shared, and used their answers to recommend better policies.</p>
+      <p class="case-paper"><a href="/assets/papers/ferpa-directories.pdf" data-watch="the student privacy paper">An Investigation of US Universities’ Implementation of FERPA Student Directory Policies and Student Privacy Preferences</a> <span class="pub-venue">CHI 2024</span></p>
+    </article>
+
+    <article class="case">
+      <h3>Seeking reproductive care</h3>
+      <p>Depending on where you live, the care you look for could have legal consequences. Information about it may also be for sale.</p>
+      <p><b>What we studied:</b> How reproductive health information can be accessed through data brokers, the companies that collect and sell personal data.</p>
+      <p class="case-paper"><a href="https://doi.org/10.1109/MSEC.2025.3579318" data-watch="the data broker paper">Medical Data for Sale: Accessing Reproductive Health Information via the Data Brokerage Landscape</a> <span class="pub-venue">IEEE Security &amp; Privacy 2025</span></p>
+    </article>
+  </section>
+
+  <footer><a href="/">← back to my homepage</a></footer>
+</main>
+<script src="/assets/js/leak-demo.js?v={{ site.time | date: '%s' }}" defer></script>

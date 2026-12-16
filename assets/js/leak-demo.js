@@ -1,7 +1,7 @@
-/* "What does this visit give away?" demo for the at-risk groups research card.
+/* "What does this visit give away?" demo on the at-risk groups page (at-risk.html).
    Step 1 reads only what the browser hands to any page; nothing leaves the device.
    Step 2 runs only on a second click: it asks geojs.io what the visitor's IP address reveals.
-   Nothing is stored. */
+   Nothing is stored: what the visitor did on the page is held in memory and gone when it closes. */
 (function () {
   var open = document.getElementById("leak-open");
   var panel = document.getElementById("leak-panel");
@@ -11,6 +11,44 @@
   var ipButton = document.getElementById("leak-ip");
   var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var started = false;
+
+  /* Notices what the visitor does before clicking: tab switches, how far they scroll, paper links. */
+  var tabSwitches = 0;
+  var furthest = null;
+  var hovered = "";
+  var opened = "";
+  var headings = Array.prototype.slice.call(document.querySelectorAll("main h2, main h3"));
+
+  function noteScroll() {
+    headings.forEach(function (h) {
+      var top = h.getBoundingClientRect().top;
+      if (top > window.innerHeight * 0.6) return;
+      if (!furthest || top > furthest.getBoundingClientRect().top) furthest = h;
+    });
+  }
+  document.addEventListener("visibilitychange", function () { if (document.hidden) tabSwitches++; });
+  window.addEventListener("scroll", noteScroll, { passive: true });
+  document.querySelectorAll("[data-watch]").forEach(function (link) {
+    link.addEventListener("mouseenter", function () { hovered = link.getAttribute("data-watch"); });
+    link.addEventListener("click", function () { opened = link.getAttribute("data-watch"); });
+  });
+
+  function duration(seconds) {
+    if (seconds < 60) return seconds + (seconds === 1 ? " second" : " seconds");
+    var minutes = Math.round(seconds / 60);
+    return "about " + minutes + (minutes === 1 ? " minute" : " minutes");
+  }
+
+  function behavior(seconds) {
+    var did = ["This page was open for " + duration(seconds) + " before you clicked."];
+    if (furthest && furthest.getBoundingClientRect().top > open.getBoundingClientRect().top) {
+      did.push("You scrolled down to \"" + furthest.textContent.trim() + "\" and came back up.");
+    }
+    if (tabSwitches) did.push("You left this tab " + (tabSwitches === 1 ? "once" : tabSwitches === 2 ? "twice" : tabSwitches + " times") + ".");
+    if (opened) did.push("You opened " + opened + ".");
+    else if (hovered) did.push("Your mouse passed over " + hovered + ", but you didn't open it.");
+    return ["what you did", did.join(" "), seconds < 10 ? "That was quick." : "Yes, sites can watch that too."];
+  }
 
   /* Adds one finding. textContent keeps outside data from being treated as HTML. */
   function line(label, value, aside) {
@@ -77,8 +115,8 @@
     return Promise.race([navigator.getBattery(), timeout]).catch(function () { return null; });
   }
 
-  function localFindings(power) {
-    var found = [];
+  function localFindings(power, seconds) {
+    var found = [behavior(seconds)];
     var now = new Date();
     var hour = now.getHours();
     var zone = Intl.DateTimeFormat().resolvedOptions().timeZone || "";
@@ -135,7 +173,7 @@
         var found = [["your ip address", d.ip]];
         if (place) found.push(["you're near", place, "A guess from your IP address, so it can be off by a city or more."]);
         if (org) found.push(["your network", org, networkGuess(org)]);
-        found.push(["so what?", "Every site you visit can see this. Your internet provider can also see which sites those are. For someone at a protest or seeking reproductive care, that can be dangerous."]);
+        found.push(["so what?", "For you, this might just be a party trick. For other people, what can be learned about them is a matter of safety. Keep scrolling."]);
         ipButton.hidden = true;
         reveal(found);
       })
@@ -154,8 +192,9 @@
     panel.scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
     if (started) return;
     started = true;
+    var seconds = Math.max(1, Math.round(performance.now() / 1000));
     battery().then(function (power) {
-      reveal(localFindings(power), function () { ipButton.hidden = false; });
+      reveal(localFindings(power, seconds), function () { ipButton.hidden = false; });
     });
   });
   ipButton.addEventListener("click", lookUpIp);
