@@ -17,4 +17,4 @@
   page: "/policy/"   # policy.html
   page_label: "See more"
   # text: "Differential privacy in the Census, policy red teaming, and ransomware policy,."
-  text: "I explore how technical evidence can shape better policy, from how we <a href='assets/papers/census.pdf'>protect census data</a> to how we <a href='assets/papers/ransomware-policy.pdf'>respond to ransomware</a>. I also work with legal scholars to find weaknesses in technology law, and to improve <a href='https://doi.org/10.4230/DagRep.15.1.1'>privacy documents</a> and data practices."
+  text: "I explore how technical evidence can shape better policy, from how we <a href='assets/papers/census.pdf'>protect census data</a> to how we <a href='assets/papers/ransomware-policy.pdf'>respond to ransomware</a>. I also work with legal scholars to find weaknesses in technology law, and to encourage responsible data practices."

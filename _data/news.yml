@@ -2,7 +2,11 @@
 # Text may contain simple HTML such as <b>bold</b> or <a href='...'>links</a>
 # (use single quotes around the link address, since the text itself is in double quotes).
 
-- date: "Nov 2026"
+- date: "Dec 2026"
+  text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> at CCC at the MIT Media Lab!"
+  image: ""
+
+- date: "Oct 2026"
   text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> at Mozilla Festival! Video link <a href='https://vimeo.com/1246453205'>here</a>!"
   image: "assets/img/news/moz.PNG"
   
@@ -10,12 +14,16 @@
   text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> at CMU's Privacy Seminar! Video link <a href='https://www.youtube.com/watch?v=DgT4470sJew'>here</a>!"
   image: ""
 
-- date: "Oct 2026"
+- date: "Sep 2026"
   text: "Presented <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a> with Zoe at the <a href='https://stanford.confex.com/stanford/2026/webprogram/Paper123456.html'>Stanford Trust &amp; Safety Conference</a>!"
   image: "assets/img/news/stan.png"
 
+- date: "Sep 2026"
+  text: "Two new preprints are out: <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a>, on what AI can infer from your phone, and <a href='https://arxiv.org/pdf/2609.20614'>our work</a> on how AI models could escape their sandboxes!"
+  image: ""
+
 - date: "May 2026"
-  text: "Presented our working group’s findings at the Privacy Law Scholars Conference!"
+  text: "Presented the output of my Berkman Klein Center working group at the <a href='https://privacyscholars.org/plsc-2026-info/'>2026 Privacy Law Scholars Conference</a>! We applied cybersecurity methods, like threat modeling and pen testing, to law and policy. It was super great to get positive feedback from real law and policymakers!"
   image: ""
 
 - date: "Mar 2026"
@@ -27,5 +35,5 @@
   image: ""
 
 - date: "Oct 2025"
-  text: "Presented <a href='https://arxiv.org/pdf/2509.28537'>Amigo</a> at ACM CCS 2025 this week!"
+  text: "Presented <a href='assets/papers/amigo-protest.pdf'>Amigo</a> at ACM CCS 2025!"
   image: "assets/img/news/ccs.png"

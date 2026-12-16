@@ -1,5 +1,6 @@
 # Grouped by year, newest first.
 # featured: true -> shown by default; the rest appear after clicking "Show all publications".
+# cofirst: true  -> shows a "Co-first author" label next to the title.
 # Each link only appears once you fill in its url.
 # Wrap your own name in <u>…</u> so it is highlighted; * marks co-first authors.
 
@@ -28,7 +29,7 @@
         - { label: "pdf", url: "assets/papers/vr-privacy.pdf" }
         - { label: "video", url: "https://www.youtube.com/watch?v=Qcmb9V5JhY8&pp=ygUMc2FyYWggcmFkd2F5" }
 
-    - title: "Policy Red Teaming: A Framework for Evaluating Technology Law"
+    - title: "Policy Red Teaming: A Framework for Evaluating Technology Law and Policy"
       authors: "<u>S. Radway</u>, et al."
       venue: "PLSC 2026 · invited working-group paper"
       links:
@@ -38,6 +39,7 @@
   papers:
     - title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
       authors: "D. Inyangson*, <u>S. Radway</u>*, T. Jois, N. Fazio, J. Mickens"
+      cofirst: true
       venue: "ACM CCS 2025"
       featured: true
       links:
@@ -50,19 +52,13 @@
         - { label: "pdf", url: "assets/papers/guillotine-hypervisor.pdf" }
 
     - title: "Medical Data for Sale: Accessing Reproductive Health Information via the Data Brokerage Landscape"
-      authors: "D. Freed, et al."   # TODO: full author list with <u>S. Radway</u>
+      authors: "D. Freed, R. McIlroy-Young, <u>S. Radway</u>, G. Becher, D. Bernabei, C. Lee, C. Dwork"
       venue: "IEEE Security &amp; Privacy 23(4), 2025"
       links:
         - { label: "pdf", url: "" }
 
-    - title: "Grand Challenges for Research on Privacy Documents (Dagstuhl Seminar 25021)"
-      authors: "F. Schaub, et al."
-      venue: "Dagstuhl Reports 15(1), 2025 · invited working-group paper"
-      links:
-        - { label: "pdf", url: "" }
-
     - title: "Fostering a Market for Responsible Data Practices"
-      authors: "N. Apthorpe, et al."
+      authors: "N. Apthorpe, E. Birrell, T. Breaux, K. Martin, R. Nithyanand, <u>S. Radway</u>, Y. Shvartzshnaider, M. Windl"
       venue: "PrivaCI 2025 · invited working-group paper"
       links:
         - { label: "pdf", url: "" }
@@ -81,13 +77,15 @@
   papers:
     - title: "Differential Privacy and Swapping: Examining De-Identification’s Impact on Minority Representation and Privacy Preservation in the U.S. Census"
       authors: "M. Christ*, <u>S. Radway</u>*, S. M. Bellovin"
+      cofirst: true
       venue: "IEEE S&amp;P 2022"
       featured: true
       links:
         - { label: "pdf", url: "assets/papers/census.pdf" }
 
     - title: "Survey and Analysis of U.S. Policies to Address Ransomware"
-      authors: "J. Blessing*, J. Drean*, <u>S. Radway</u>"
+      authors: "J. Blessing*, J. Drean*, <u>S. Radway</u>*"
+      cofirst: true
       venue: "MIT Science Policy Review 3, pp. 38–46, 2022"
       links:
         - { label: "pdf", url: "assets/papers/ransomware-policy.pdf" }
