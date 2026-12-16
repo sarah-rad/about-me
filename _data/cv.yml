@@ -1,43 +1,52 @@
 # Short lists at the bottom of the page.
 service:
-  - "Creator &amp; lead, Policy Red Teaming Working Group, Berkman Klein Center (2024–25)"
-  - "Program committee, Workshop on Inclusive Privacy and Security (WIPS), 2023–"
-  - "Poster program committee, SOUPS 2023 &amp; 2024"
-  - "Reviewer, CHI 2026 · Tadpole reviewer, PETS 2027"
-  - "Executive Editor, MIT Science Policy Review (2022–23)"
+  - "Creator &amp; Leader of Policy Red Teaming Working Group, Berkman Klein Center (2024–26)"
+  - "Program Committee, Workshop on Inclusive Privacy and Security (WIPS) (2023)"
+  - "SOUPS Poster Program Committee (2023 &amp; 2024)"
+  - "Reviewer, Conference on Human Factors in Computing Systems (CHI) (2026)" 
+  - "Tadpole reviewer, Privacy Enhancing Technologies Symposium (PETS) (2027)"
+  - "Executive Editor, MIT Science Policy Review (MIT SPR) (2022-23)"
 
+# description is optional: it appears in smaller text under the title.
 teaching:
-  - "TA, CS297R Masters Capstone, Harvard (Spring 2025)"
-  - "Student Coordinator, Emerging Scholars Program (2021–23)"
-  - "Group Leader, SUITS Research Team (2019–21)"
+  - title: "Teaching Fellow, CS297R Masters Research Capstone Course, Harvard (Spring 2025)"
+    description: "Advised 15 students on three capstone research projects."
+  - title: "Student Coordinator, Emerging Scholars Program (2021-23)"
+    description: "Oversaw a discussion-based course encouraging students to pursue computer science beyond the introductory level."
+  - title: "Group Leader, SUITS Research Team (2019-21)"
+    description: "Founded and led an undergraduate team of NASA SUITS Challenge finalists, building an augmented reality interface for NASA's new spacesuit."
 
-# Grouped by year, newest first.
-# url is optional: fill it in and the award becomes a link.
+# Newest first. url and description are optional: url makes the title a link,
+# and description appears in smaller text under it.
 awards:
-  - year: 2023
-    items:
-      - title: "Outstanding Graduate Contributor to Engineering Education Award, Tufts"
-        url: ""
-      - title: "Harvard GSAS Prize Fellowship"
-        url: ""
+  - title: "Outstanding Graduate Contributor to Engineering Education Award, Tufts (2023)"
+    url: "https://engineering.tufts.edu/news-events/news/2023-graduate-awards-announced"
+    description: "The School of Engineering’s sole recipient that year."
 
-  - year: 2022
-    items:
-      - title: "NSF Graduate Research Fellowship"
-        url: ""
-      - title: "Kirk and Janelle Loevner Endowed Fellowship (2022–23)"
-        url: ""
-      - title: "1st place, 15-minute talk, Tufts Student Research Competition"
-        url: ""
+  - title: "Harvard GSAS Prize Fellowship (2023)"
+    url: ""
+    description: ""
 
-  - year: 2021
-    items:
-      - title: "Columbia CS Theodore R. Bashkow Award"
-        url: ""
-      - title: "NASA SUITS Finalist"
-        url: ""
+  - title: "NSF Graduate Research Fellowship (2022)"
+    url: "https://www.nsf.gov/funding/opportunities/grfp-nsf-graduate-research-fellowship-program"
+    description: "National fellowship recognizing and supporting outstanding graduate students in STEM."
 
-  - year: 2020
-    items:
-      - title: "Columbia Leadership and Excellence Award"
-        url: ""
+  - title: "Kirk and Janelle Loevner Endowed Fellowship (2022–23)"
+    url: ""
+    description: ""
+
+  - title: "1st place, 15-minute talk, Tufts Student Research Competition (2022)"
+    url: ""
+    description: ""
+
+  - title: "Columbia CS Theodore R. Bashkow Award (2021)"
+    url: "https://www.cs.columbia.edu/student-awards/"
+    description: "For computer science seniors who have excelled in independent projects."
+
+  - title: "NASA SUITS Finalist (2021)"
+    url: "https://www.nasa.gov/learning-resources/spacesuit-user-interface-technologies-for-students/"
+    description: "Led a team designing an augmented reality interface for NASA’s new spacesuit."
+
+  - title: "Columbia Leadership and Excellence Award (2020)"
+    url: "https://www.cc-seas.columbia.edu/LEA"
+    description: "Honored for work in Inclusion &amp; Advocacy."

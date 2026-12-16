@@ -126,19 +126,14 @@ layout: default
       <h2 id="h-service">Service &amp; Teaching</h2>
       <ul class="plain">
         {% for s in site.data.cv.service %}<li>{{ s }}</li>{% endfor %}
-        {% for s in site.data.cv.teaching %}<li>{{ s }}</li>{% endfor %}
+        {% for s in site.data.cv.teaching %}<li>{{ s.title }}{% if s.description and s.description != "" %}<span class="sub">{{ s.description }}</span>{% endif %}</li>{% endfor %}
       </ul>
     </section>
     <section aria-labelledby="h-awards">
       <h2 id="h-awards">Awards</h2>
-      {% for group in site.data.cv.awards %}
-      <div class="year">
-        <h3>{{ group.year }}</h3>
-        <ul class="plain">
-          {% for a in group.items %}<li>{% if a.url and a.url != "" %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}</li>{% endfor %}
-        </ul>
-      </div>
-      {% endfor %}
+      <ul class="plain">
+        {% for a in site.data.cv.awards %}<li>{% if a.url and a.url != "" %}<a href="{{ a.url }}">{{ a.title }}</a>{% else %}{{ a.title }}{% endif %}{% if a.description and a.description != "" %}<span class="sub">{{ a.description }}</span>{% endif %}</li>{% endfor %}
+      </ul>
     </section>
   </div>
 

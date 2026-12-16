@@ -4,7 +4,7 @@
   icon: phone
   page: "/ai-security/"   # ai-security.html
   page_label: "See more"
-  text: "I explore the capability of AI systems to create security and privacy harms, ranging from <a href='assets/papers/priva-see.pdf'>learning sensitive information about users</a> to <a href='assets/papers/inf-engine-fingerprinting.pdf'>evading sandboxing mechanisms</a>. I also explore how to <a href='assets/papers/guillotine-hypervisor.pdf'>prevent these harms</a>."
+  text: "I explore the capability of AI systems to create security and privacy harms, ranging from <a href='assets/papers/priva-see.pdf'>learning sensitive information about users</a> to <a href='assets/papers/inf-engine-fingerprinting.pdf'>evading sandboxing mechanisms</a>. I also explore how to <a href='assets/papers/guillotine-hypervisor.pdf'>prevent these harms using hardware mechanisms</a>."
 
 - title: "Security For At-Risk Groups"
   icon: shield
@@ -17,4 +17,4 @@
   page: "/policy/"   # policy.html
   page_label: "See more"
   # text: "Differential privacy in the Census, policy red teaming, and ransomware policy,."
-  text: "I explore how technology and regulation intersect, and how we can inform one another's work. For example, I have provided quantitative analyses of US Census de-identification methods and I have contributed to working groups on privacy documents and responsible data practices."
+  text: "I explore how technical evidence can shape better policy, from how we <a href='assets/papers/census.pdf'>protect census data</a> to how we <a href='assets/papers/ransomware-policy.pdf'>respond to ransomware</a>. I also work with legal scholars to find weaknesses in technology law, and to improve <a href='https://doi.org/10.4230/DagRep.15.1.1'>privacy documents</a> and data practices."
