@@ -1,12 +1,12 @@
 # Research-area cards. icon: phone | shield | scales
-- title: "AI systems security &amp; privacy"
+- title: "AI Systems Security &amp; Privacy"
   icon: phone
-  text: "What AI agents can infer from your phone, fingerprinting inference engines, harms stemming from on-device models."
+  text: "."
 
-- title: "Security for at-risk groups"
+- title: "Security For At-Risk Groups"
   icon: shield
-  text: "Mesh messaging for protesters, student directory information, and  reproductive-health data brokers."
+  text: "Mesh messaging for protesters, reproductive-health data brokers, and student directory information misuse."
 
-- title: "Tech-informed policy"
+- title: "Public Data &amp; Policy"
   icon: scales
-  text: "Policy red teaming, differential privacy in the Census, and ransomware policy,."
+  text: "Differential privacy in the Census, policy red teaming, and ransomware policy,."

@@ -177,9 +177,8 @@ footer {
   .content { display: contents; }
   .intro { order: -2; }
   .sidebar { position: static; order: -1; }
-  /* News is in the main column here: small thumbnail beside the text */
-  .sidebar .news-item { flex-direction: row; align-items: flex-start; gap: 16px; }
-  .sidebar .news-item img { flex: 0 0 96px; width: 96px; height: 64px; aspect-ratio: auto; }
+  /* News is in the main column here: smaller image, still under the text */
+  .sidebar .news-item img { width: 100%; max-width: 300px; align-self: flex-start; }
 }
 
 /* Service & teaching and Awards: one above the other */
