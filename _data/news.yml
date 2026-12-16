@@ -19,7 +19,7 @@
   image: "assets/img/news/stan.png"
 
 - date: "Sep 2026"
-  text: "Two new preprints are out: <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a>, on what AI can infer from your phone, and <a href='https://arxiv.org/pdf/2609.20614'>our work</a> on how AI models could escape their sandboxes!"
+  text: "Two new preprints are out: <a href='https://arxiv.org/pdf/2609.28537'>Priva-See</a>, on what AI can infer from your phone, and <a href='https://arxiv.org/pdf/2609.20614'>our work</a> on how AI models could use inference engines to escape their sandboxes!"
   image: ""
 
 - date: "May 2026"

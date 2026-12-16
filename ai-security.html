@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "AI Systems Security & Privacy"
-description: "Overview of my research on AI systems: what they can infer about people, how they could escape their sandboxes, and how to contain them."
+description: "Overview of my research on AI systems security and privacy"
 permalink: /ai-security/
 ---
 <main class="page page--narrow">
@@ -9,31 +9,70 @@ permalink: /ai-security/
   <header class="topic-intro">
     <a class="back" href="/">← Sarah Radway</a>
     <h1>AI Systems Security &amp; Privacy</h1>
-    <p>AI systems can learn things about us that we never meant to share, and they’re getting better at breaking the software meant to contain them. I study how these harms could happen in practice, and how to design systems that prevent them.</p>
+    <p>AI systems can learn things about us that we never meant to share, 
+      and they're getting better at breaking the software systems meant to contain them. 
+      I study how these harms could happen in practice, 
+      and how to design systems that prevent them.</p>
   </header>
 
   <!-- ===== Research ===== -->
   <section aria-labelledby="h-topics">
-    <h2 id="h-topics">What happens when an AI…</h2>
+    <h2 id="h-topics">What happens when an AI...</h2>
 
     <article class="case">
       <h3>Looks through your phone?</h3>
-      <p>When you let an app see your photos, you aren’t only sharing the photos. You’re also sharing everything an AI can work out from them, which could include your health, your politics or where you spend your time.</p>
-      <p><b>What we built:</b> Priva-See, an app that shows people what AI can infer from the data on their phones, such as photos, calendars, contacts and location. In our study, 465 people ran it on their own phones. With only some of their data, it could often make accurate, invasive guesses about their lives and the people close to them. Seeing those guesses changed how willing people were to share their data, and we recommend ways for phones to ask for consent more honestly.</p>
+      <p>When you let an app see the photos in your camera roll, 
+        you aren’t just sharing the photos. 
+        You’re also sharing everything an AI can infer about you 
+        from those photos.</p>
+      <p><b>What we built:</b> Priva-See, an app that shows people 
+        what AI can infer from the data on their phones 
+        (namely, from their photos, calendars, contacts and location). 
+        In our study, 465 people ran Priva-See on their own smartphones. 
+        With only some of their data, Priva-See could often make accurate, 
+        invasive guesses about their lives and the people close to them;
+        for example, it predicted people's immigration status, 
+        medical conditions, and more. 
+        In our study, seeing those inferences made users 
+        less willing to share their data.
+        We propose ways for smartphone operating systems 
+        to help users better understand these risks.</p>
       <p class="case-paper"><a href="/assets/papers/priva-see.pdf">Privacy Leakage Through AI-mediated Analysis of Smartphone Data</a> <span>arXiv 2026</span></p>
     </article>
 
     <article class="case">
       <h3>Tries to escape its sandbox?</h3>
-      <p>AI models are usually run inside restricted environments, called sandboxes, that limit what they can do. Models from leading AI companies have already broken out of theirs. One part of the system is always within a model’s reach: the inference engine, the software that runs the model itself.</p>
-      <p><b>What we found:</b> A misaligned model could work out which inference engine it’s running on, then use that engine’s weaknesses to take control of it, using only the text it generates. We documented telltale behaviors in five popular engines, demonstrated a proof-of-concept attack, and describe how engines could be changed to make this harder.</p>
+      <p>AI models are usually run inside restricted environments, 
+        called sandboxes, that limit what they can do. 
+        Models from leading AI companies 
+        have already broken out of their sandboxes. 
+        In response, companies have started to build sandboxes that are harder for models to escape, 
+        limiting software and hardware resources that models can access.
+        However, one part of the system must always remain within a model’s reach: 
+        the inference engine, the software that runs the model itself.</p>
+      <p><b>What we found:</b> A misaligned model could determine 
+        its underlying inference engine using a series of carefully crafted prompts.  
+        The model could then use that engine's weaknesses to take control of the underlying system, 
+        using only the output it generates. 
+        We documented identifiable inference engine behaviors 
+        in five popular engines, 
+        demonstrated a proof-of-concept attack to the bare metal, 
+        and describe how inference engines should be changed 
+        to make this attack harder for models to execute.</p>
       <p class="case-paper"><a href="/assets/papers/inf-engine-fingerprinting.pdf">Inference-Engine Fingerprinting Attacks are Practical: Exploring Model-Driven Environmental Discovery, Exploitation, and Escape</a> <span>arXiv 2026</span></p>
     </article>
 
     <article class="case">
       <h3>Is too dangerous to trust?</h3>
-      <p>We can’t fully explain how today’s largest models reach their decisions, and training a model to behave well doesn’t guarantee that it will. If a very powerful model went rogue, we would need a reliable way to contain it.</p>
-      <p><b>What we proposed:</b> Guillotine, a design for isolating powerful AI models at every level, from the software down to the chips. It also borrows physical fail-safes from places like nuclear power plants, so that as a last resort, people could cut a data center’s network cables or even flood the building.</p>
+      <p>We do not fully understand how today’s models 
+        reach their decisions, 
+        and training a model to behave in an aligned manner 
+        doesn’t guarantee that it will. 
+        If a very powerful model went rogue, 
+        we would need a reliable way to contain it.</p>
+      <p><b>What we proposed:</b> Guillotine, a design for isolating powerful AI models 
+        at every level, from the software layer down to the physical hardware. 
+        It also borrows physical fail-safes from places like nuclear power plants as a last resort, to cut a data center’s network cables.</p>
       <p class="case-paper"><a href="/assets/papers/guillotine-hypervisor.pdf">Guillotine: Hypervisors for Isolating Malicious AIs</a> <span class="pub-venue">HotOS 2025</span></p>
     </article>
   </section>
