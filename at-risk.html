@@ -19,11 +19,16 @@ permalink: /at-risk/
     <button type="button" class="btn leak-open" id="leak-open" aria-expanded="false" aria-controls="leak-panel" hidden>go on, show me</button>
     <noscript><p>You have JavaScript turned off, so this demo can’t run. Good for you!</p></noscript>
     <div class="leak" id="leak-panel" hidden>
-      <p>You clicked one button. Here’s what your browser tells any site that asks:</p>
-      <dl id="leak-out" aria-live="polite"></dl>
-      <button type="button" class="leak-ip" id="leak-ip" hidden>now look up my IP address</button>
-      <p class="leak-note">I don’t save any of this. The IP lookup only runs if you click it, and asks <a href="https://www.geojs.io/">geojs.io</a>, which will see your IP address.</p>
+      <p>Any website you open can get all of this, without asking you:</p>
+      <div id="leak-out"></div>
+      <p class="leak-total" id="leak-total" aria-live="polite"></p>
+      <div class="leak-step" id="leak-ip-step" hidden>
+        <p><b>There’s one more: your IP address.</b> Every website receives it automatically. To show you what it reveals, I have to use an outside service, <a href="https://www.geojs.io/">geojs.io</a>, which will see your IP address. Everything above stayed in your browser.</p>
+        <button type="button" class="leak-ip" id="leak-ip">look up my IP address</button>
+      </div>
+      <p class="leak-note">I don’t save any of this.</p>
     </div>
+    <p>For you, this might just be a party trick. For other people, what can be learned about them is a matter of safety.</p>
   </section>
 
   <!-- ===== Research. data-watch is the name the demo uses for a link the visitor hovers over or opens. ===== -->
