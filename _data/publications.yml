@@ -1,6 +1,7 @@
 # Grouped by year, newest first.
 # featured: true -> shown by default; the rest appear after clicking "Show all publications".
 # cofirst: true  -> shows a "Co-first author" label next to the title.
+# "First author" label is automatic when your underlined name comes first (and cofirst is not set).
 # Each link only appears once you fill in its url.
 # Wrap your own name in <u>…</u> so it is highlighted; * marks co-first authors.
 
