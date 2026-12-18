@@ -39,7 +39,7 @@
 - year: 2025
   papers:
     - title: "Amigo: Secure Group Mesh Messaging in Realistic Protest Settings"
-      authors: "D. Inyangson*, <u>S. Radway</u>*, T. Jois, N. Fazio, J. Mickens"
+      authors: "D. Inyangson*, <u>S. Radway</u>*, T. Jois, N. Fazio, J. Mickens (*Co-First Authors)"
       cofirst: true
       venue: "ACM CCS 2025"
       featured: true
@@ -77,7 +77,7 @@
 - year: 2022
   papers:
     - title: "Differential Privacy and Swapping: Examining De-Identification’s Impact on Minority Representation and Privacy Preservation in the U.S. Census"
-      authors: "M. Christ*, <u>S. Radway</u>*, S. M. Bellovin"
+      authors: "M. Christ*, <u>S. Radway</u>*, S. M. Bellovin (*Co-First Authors)"
       cofirst: true
       venue: "IEEE S&amp;P 2022"
       featured: true
@@ -85,7 +85,7 @@
         - { label: "pdf", url: "assets/papers/census.pdf" }
 
     - title: "Survey and Analysis of U.S. Policies to Address Ransomware"
-      authors: "J. Blessing*, J. Drean*, <u>S. Radway</u>*"
+      authors: "J. Blessing*, J. Drean*, <u>S. Radway</u>* (*Co-First Authors)"
       cofirst: true
       venue: "MIT Science Policy Review 3, pp. 38–46, 2022"
       links:
